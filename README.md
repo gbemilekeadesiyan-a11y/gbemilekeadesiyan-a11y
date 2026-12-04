@@ -44,7 +44,7 @@ I'm a Computer Information Science major at **Livingstone College**, originally 
 
 I like problems that sit where infrastructure meets people. Most of what I build comes from noticing something broken in a place I've lived and deciding to take a run at it.
 
-- Building **[Epiphany](https://github.com/gbemilekeadesiyan-a11y/epiphany-rw-connect)**, a super-app for Rwanda covering tourism, events, mobility, payments and marketplace &nbsp;[![live](https://img.shields.io/badge/live-10B981?style=flat-square&logoColor=white)]([https://epiphany-rw-connect.lovable.app](https://epiphany-rw-connect.vercel.app/))
+- Building **[Epiphany](https://github.com/gbemilekeadesiyan-a11y/epiphany-rw-connect)**, a super-app for Rwanda covering tourism, events, mobility, payments and marketplace &nbsp;[![live](https://img.shields.io/badge/live-10B981?style=flat-square&logoColor=white)]((https://epiphany-rw-connect.vercel.app/))
 - Building **[dēmos](https://github.com/gbemilekeadesiyan-a11y/Demos)**, a workspace-based consensus and voting platform
 - Built **[GbemiShield](https://github.com/gbemilekeadesiyan-a11y/-grand-marina-iot-security)** on a **cybersecurity externship with Hydroficient**, using Isolation Forest for anomaly detection on sensor data
 - Wrote a **[personal finance manager](https://github.com/gbemilekeadesiyan-a11y/Finance_Tracker_New)** and **[Uni Parent](https://github.com/gbemilekeadesiyan-a11y/Uni-Parent)**, a zero-dependency student day planner
